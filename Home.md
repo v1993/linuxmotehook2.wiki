@@ -19,6 +19,8 @@ Orientation=sideways-left
 
 ```
 
+See also [example config](https://github.com/v1993/linuxmotehook2/blob/main/ExampleConfig.ini) for an example of config that uses all available features.
+
 ## Global settings
 
 ### `Port`
