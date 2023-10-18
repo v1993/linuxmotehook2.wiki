@@ -38,7 +38,7 @@ Describes how motion should be transformed before passing it on. Valid values ar
 
 ### `SendButtons`
 
-Boolean, telling whether or not to send button presses as well as motion data. Defaults to `false` to encourage users to configure button presses directly from evdev/SDL (which has somewhat lower latency), but can be enabled if doing so is problematic for one reason or another. **This also applies to buttons on extensions!**
+Boolean, telling whether or not to send button presses as well as motion data. Defaults to `true` since many emulators struggle to properly manage input from multiple event nodes of wiimote, especially after restarting/reconnecting; however, this has a minor latency penalty compared to reading events directly. **This also applies to buttons on extensions!**
 
 ### `GyroNormalizationFactor`
 
