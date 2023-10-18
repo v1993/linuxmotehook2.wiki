@@ -2,7 +2,7 @@ Welcome to the linuxmotehook2 wiki!
 
 # Config file documentation
 
-Config files of linuxmotehook2 follow INI-like structure. They may include `[Linuxmotehook]` section for global settings and per-wiimote sections, either empty or with overrides. Please note that wiimotes not in config file won't be served! This is done to allow for more complex setups with few motion servers running at once to bypass 4 device limit of DSU protocol.
+Config files of linuxmotehook2 follow INI-like structure. They may include `[Linuxmotehook]` section for global settings and per-wiimote sections, either empty or with overrides. Please note that wiimotes not in config file won't be served by default! This is done to allow for more complex setups with few motion servers running at once to bypass 4 device limit of DSU protocol.
 
 All values have reasonable defaults, so it's advised to avoid setting them unless you know what you're doing. As such, your hand-written config file will probably look something like this:
 
@@ -35,6 +35,10 @@ Describes how motion should be transformed before passing it on. Valid values ar
 * `sideways-left` - use when game expects you to have "normal" controller and you're holding wiimote sideways (e.g. switch's handheld/procon, Citra, Wii U's gamepad, etc.).
 * `sideways-right` - practically speaking, probably not useful with this motion server.
 * `inverted` - useful in a rare case when game expects sideways right joycon and you're holding wiimote sideways too.
+
+### `AllowlistMode`
+
+If only Wiimotes with a corresponding section in config should be served. Defaults to `true` unless program is ran with no config file specified. It's recommended to avoid disabling this option and be explicit about what Wiimotes should be served, but it can be useful on some setups and/or while working on config.
 
 ### `SendButtons`
 
